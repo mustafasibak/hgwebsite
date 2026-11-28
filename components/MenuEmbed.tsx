@@ -84,7 +84,9 @@ export default function MenuEmbed({
 }: MenuEmbedProps) {
   const isKiosk = mode === 'kiosk'
   const { locale } = useMenuLocale()
-  const includeMittagstisch = Boolean(weekPlan?.week?.length)
+  // Always show the tab when the kiosk/menu wired weekPlan — never hide it
+  // just because today’s board is still empty (owner not published yet).
+  const includeMittagstisch = weekPlan != null
   const tabOrder = useMemo(
     () => getMenuTabOrder(menuCategories, { includeMittagstisch }),
     [menuCategories, includeMittagstisch],

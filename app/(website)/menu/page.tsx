@@ -3,6 +3,7 @@ import MenuLangBar from '@/components/MenuLangBar'
 import MenuPhoto from '@/components/MenuPhoto'
 import { MenuLocaleProvider } from '@/components/MenuLocaleContext'
 import { getMenu } from '@/lib/menu-api'
+import { getWeekPlan } from '@/lib/mittagstisch'
 import { site } from '@/lib/site'
 
 export const metadata = {
@@ -14,13 +15,13 @@ export const metadata = {
 export const revalidate = 0
 
 export default async function MenuPage() {
-  const menuCategories = await getMenu()
+  const [menuCategories, weekPlan] = await Promise.all([getMenu(), getWeekPlan()])
 
   return (
     <MenuLocaleProvider>
       <div className="container" style={{ padding: '32px 20px 48px', maxWidth: 1120 }}>
         <MenuLangBar />
-        <MenuEmbed menuCategories={menuCategories} />
+        <MenuEmbed menuCategories={menuCategories} weekPlan={weekPlan} />
 
         <div style={{ marginTop: 36, textAlign: 'center' }}>
           <a
