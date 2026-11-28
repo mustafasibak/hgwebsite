@@ -37,6 +37,7 @@ export const menuItemPhotos: Record<string, string> = {
   '112': '/essen/fitpfanne112.png',
   '129': '/essen/bauernfruehstuck129-removebg-preview.png',
   '252': '/essen/mixgrill252.png',
+  '253': '/essen/grilltellerpute253-nobg.png',
   '312': '/essen/adana312.png',
   // Menü mit Pommes + Getränk
   '257': '/essen/cheeseburgermenu257.png',
