@@ -1,6 +1,7 @@
 /** Item photos in public/essen – keyed by menu item id */
 export const menuItemPhotos: Record<string, string> = {
   // Klassiker
+  '1': '/essen/halbeshaehnchen1-nobg.png',
   '80': '/essen/haehnchenspezial80.png',
   '2': '/essen/halbespommes2.png',
   '111': '/essen/ganzgrillhaehnchen111.png',
