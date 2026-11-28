@@ -1644,6 +1644,14 @@ html.kiosk-root {
   color: var(--muted);
 }
 
+.mittagstisch-empty {
+  margin: 0;
+  padding: 16px 4px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
 .menu-layout--kiosk .mittagstisch-week--compact .mittagstisch-day-name {
   font-size: 1.1rem;
 }

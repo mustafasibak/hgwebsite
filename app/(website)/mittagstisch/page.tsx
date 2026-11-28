@@ -34,7 +34,7 @@ export default async function MittagstischPage() {
       </div>
 
       <div style={{ display: 'grid', gap: 16 }}>
-        {todayPlan && (
+        {todayPlan ? (
           <div
             className="info-box"
             style={{
@@ -100,6 +100,13 @@ export default async function MittagstischPage() {
                 )
               })}
             </div>
+          </div>
+        ) : (
+          <div className="info-box">
+            <p style={{ margin: 0, fontSize: '0.95rem', lineHeight: 1.7, color: 'var(--muted)' }}>
+              Für heute ist noch kein Mittagstisch freigeschaltet. Bitte gleich nochmal schauen
+              oder an der Kasse fragen.
+            </p>
           </div>
         )}
       </div>

@@ -16,7 +16,7 @@ type MittagstischWeekViewProps = {
   compact?: boolean
 }
 
-/** Shared week plan UI — same data as /mittagstisch (API + fallback). */
+/** Shared lunch-board UI — always mounted; empty state when today isn’t published yet. */
 export default function MittagstischWeekView({
   week,
   locale = 'de',
@@ -36,7 +36,7 @@ export default function MittagstischWeekView({
       </div>
 
       <div className="mittagstisch-week-days">
-        {todayPlan && (
+        {todayPlan ? (
           <div
             key={todayPlan.date}
             className="mittagstisch-day info-box mittagstisch-day--today"
@@ -74,6 +74,10 @@ export default function MittagstischWeekView({
                 )
               })}
             </div>
+          </div>
+        ) : (
+          <div className="mittagstisch-day info-box mittagstisch-day--empty">
+            <p className="mittagstisch-empty">{t(locale, 'mittagstischEmpty')}</p>
           </div>
         )}
       </div>

@@ -205,6 +205,8 @@ const ui = {
     mittagstischFallback:
       'Beispielwoche – das aktuelle Tagesangebot erfragen Sie an der Kasse.',
     mittagstischToday: 'Heute',
+    mittagstischEmpty:
+      'Für heute ist noch kein Mittagstisch freigeschaltet. Bitte gleich nochmal schauen oder an der Kasse fragen.',
   },
   en: {
     kioskNotice: 'No ordering here – please order at the counter.',
@@ -251,6 +253,8 @@ const ui = {
     mittagstischFallback:
       'Sample week – please ask at the counter for today’s specials.',
     mittagstischToday: 'Today',
+    mittagstischEmpty:
+      'Today’s lunch specials are not published yet. Please check back shortly or ask at the counter.',
   },
   ar: {
     kioskNotice: 'لا يُطلب من هنا — يُرجى الطلب من الكاشير',
@@ -261,6 +265,8 @@ const ui = {
     mittagstischTab: 'غداء اليوم',
     mittagstischToday: 'اليوم',
     mittagstischHours: 'يومياً من ١١:٣٠ — بينما الكمية متوفرة',
+    mittagstischEmpty:
+      'قائمة غداء اليوم غير متاحة بعد — يُرجى السؤال عند الكاشير',
     additiveLegendHeading: 'مواد مضافة',
     additiveLegendNote: 'الأرقام على الأطباق تشير إلى هذا الجدول',
     cartTitleEstimate: 'طلبك',
