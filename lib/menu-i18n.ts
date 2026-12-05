@@ -136,6 +136,10 @@ export const menuItemEnById: Record<string, MenuItemEn> = {
   '1': { nameEn: '1/2 grilled chicken' },
   '2': { nameEn: '1/2 grilled chicken with fries' },
   '80': { nameEn: '1/2 grilled chicken special', descEn: 'garlic sauce, garlic bread' },
+  '81': {
+    nameEn: '1/2 grilled chicken special menu',
+    descEn: 'choice of ketchup / mayo',
+  },
   'buffalo-strips-4': { nameEn: 'Buffalo strips (4 pcs.)', descEn: 'Buffalo sauce' },
   // Getränke
   '76': { nameEn: 'Coffee' },
@@ -201,6 +205,10 @@ const ui = {
     mittagstischFallback:
       'Beispielwoche – das aktuelle Tagesangebot erfragen Sie an der Kasse.',
     mittagstischToday: 'Heute',
+    mittagstischEmpty:
+      'Für heute ist noch kein Mittagstisch freigeschaltet. Bitte gleich nochmal schauen oder an der Kasse fragen.',
+    holidayTapeMessage:
+      'Betriebsurlaub  ·  Geschlossen 23.12.26 – 01.01.27  ·  Wieder geöffnet ab 02.01.27 um 11:30',
   },
   en: {
     kioskNotice: 'No ordering here – please order at the counter.',
@@ -247,6 +255,10 @@ const ui = {
     mittagstischFallback:
       'Sample week – please ask at the counter for today’s specials.',
     mittagstischToday: 'Today',
+    mittagstischEmpty:
+      'Today’s lunch specials are not published yet. Please check back shortly or ask at the counter.',
+    holidayTapeMessage:
+      'Holiday closure  ·  Closed 23 Dec 2026 – 1 Jan 2027  ·  Open again from 2 Jan 2027 at 11:30',
   },
   ar: {
     kioskNotice: 'لا يُطلب من هنا — يُرجى الطلب من الكاشير',
@@ -257,6 +269,8 @@ const ui = {
     mittagstischTab: 'غداء اليوم',
     mittagstischToday: 'اليوم',
     mittagstischHours: 'يومياً من ١١:٣٠ — بينما الكمية متوفرة',
+    mittagstischEmpty:
+      'قائمة غداء اليوم غير متاحة بعد — يُرجى السؤال عند الكاشير',
     additiveLegendHeading: 'مواد مضافة',
     additiveLegendNote: 'الأرقام على الأطباق تشير إلى هذا الجدول',
     cartTitleEstimate: 'طلبك',
@@ -264,6 +278,8 @@ const ui = {
     cartTotal: 'المجموع',
     cartAddEstimate: 'أضف إلى الطلب',
     cartKioskDisclaimer: 'لا يُطلب من هنا — يُرجى الطلب من الكاشير — تُفرَّغ القائمة بعد ٣ دقائق دون نشاط',
+    holidayTapeMessage:
+      'إجازة التشغيل  ·  مغلق من ٢٣.١٢.٢٠٢٦ حتى ١.١.٢٠٢٧  ·  نفتح مجددًا من ٢.١.٢٠٢٧ الساعة ١١:٣٠',
   },
 } as const
 
