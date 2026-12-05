@@ -207,6 +207,9 @@ const ui = {
     mittagstischToday: 'Heute',
     mittagstischEmpty:
       'Für heute ist noch kein Mittagstisch freigeschaltet. Bitte gleich nochmal schauen oder an der Kasse fragen.',
+    holidayTapeLabel: 'Betriebsurlaub',
+    holidayTapeMessage:
+      'Geschlossen 23.12.26 – 01.01.27  ·  Wieder geöffnet ab 02.01.27 um 11:30',
   },
   en: {
     kioskNotice: 'No ordering here – please order at the counter.',
@@ -255,6 +258,9 @@ const ui = {
     mittagstischToday: 'Today',
     mittagstischEmpty:
       'Today’s lunch specials are not published yet. Please check back shortly or ask at the counter.',
+    holidayTapeLabel: 'Holiday closure',
+    holidayTapeMessage:
+      'Closed 23 Dec 2026 – 1 Jan 2027  ·  Open again from 2 Jan 2027 at 11:30',
   },
   ar: {
     kioskNotice: 'لا يُطلب من هنا — يُرجى الطلب من الكاشير',
@@ -274,6 +280,9 @@ const ui = {
     cartTotal: 'المجموع',
     cartAddEstimate: 'أضف إلى الطلب',
     cartKioskDisclaimer: 'لا يُطلب من هنا — يُرجى الطلب من الكاشير — تُفرَّغ القائمة بعد ٣ دقائق دون نشاط',
+    holidayTapeLabel: 'إجازة التشغيل',
+    holidayTapeMessage:
+      'مغلق من ٢٣.١٢.٢٠٢٦ حتى ١.١.٢٠٢٧  ·  نفتح مجددًا من ٢.١.٢٠٢٧ الساعة ١١:٣٠',
   },
 } as const
 

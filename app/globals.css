@@ -396,7 +396,7 @@ html.kiosk-root {
 .kiosk-header {
   background: var(--yellow-soft);
   border-bottom: 2px solid var(--border-dark);
-  padding: 10px 16px;
+  padding: 10px 16px 0;
 }
 
 .kiosk-header-bar {
@@ -407,6 +407,72 @@ html.kiosk-root {
   justify-content: space-between;
   gap: 16px;
   flex-wrap: wrap;
+  padding-bottom: 10px;
+}
+
+/* Betriebsurlaub sliding tape (variant C) — under kiosk notice */
+.kiosk-holiday-tape {
+  margin: 0 -16px;
+  border-top: 2px solid var(--border-dark);
+}
+
+.kiosk-holiday-tape__label {
+  background: var(--accent-dark);
+  color: #fff;
+  text-align: center;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 6px 12px 4px;
+  line-height: 1.2;
+}
+
+.kiosk-holiday-tape__marquee {
+  overflow: hidden;
+  background: var(--accent);
+  color: var(--yellow-soft);
+  height: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.kiosk-holiday-tape__track {
+  display: inline-flex;
+  white-space: nowrap;
+  font-weight: 800;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  animation: kiosk-holiday-tape-scroll 26s linear infinite;
+  will-change: transform;
+}
+
+.kiosk-holiday-tape__track span {
+  padding: 0 10px;
+}
+
+@keyframes kiosk-holiday-tape-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kiosk-holiday-tape__track {
+    animation: none;
+    transform: none;
+  }
+
+  .kiosk-holiday-tape__marquee {
+    justify-content: center;
+  }
+
+  .kiosk-holiday-tape__track span[aria-hidden='true'] {
+    display: none;
+  }
 }
 
 /* Kiosk attract / screensaver (long idle) */
