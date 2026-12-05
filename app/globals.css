@@ -410,29 +410,17 @@ html.kiosk-root {
   padding-bottom: 10px;
 }
 
-/* Betriebsurlaub sliding tape (variant C) — under kiosk notice */
+/* Betriebsurlaub sliding tape — full-width scrolling band under kiosk notice */
 .kiosk-holiday-tape {
   margin: 0 -16px;
   border-top: 2px solid var(--border-dark);
-}
-
-.kiosk-holiday-tape__label {
-  background: var(--accent-dark);
-  color: #fff;
-  text-align: center;
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  padding: 6px 12px 4px;
-  line-height: 1.2;
 }
 
 .kiosk-holiday-tape__marquee {
   overflow: hidden;
   background: var(--accent);
   color: var(--yellow-soft);
-  height: 40px;
+  height: 42px;
   display: flex;
   align-items: center;
 }
@@ -441,14 +429,14 @@ html.kiosk-root {
   display: inline-flex;
   white-space: nowrap;
   font-weight: 800;
-  font-size: 0.95rem;
+  font-size: 0.98rem;
   letter-spacing: 0.02em;
-  animation: kiosk-holiday-tape-scroll 26s linear infinite;
+  animation: kiosk-holiday-tape-scroll 24s linear infinite;
   will-change: transform;
 }
 
 .kiosk-holiday-tape__track span {
-  padding: 0 10px;
+  padding: 0 12px;
 }
 
 @keyframes kiosk-holiday-tape-scroll {
