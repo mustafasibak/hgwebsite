@@ -410,7 +410,7 @@ html.kiosk-root {
   padding-bottom: 10px;
 }
 
-/* Betriebsurlaub sliding tape — full-width scrolling band under kiosk notice */
+/* Betriebsurlaub sliding tape — JS-driven scroll (CSS animation often disabled on kiosk TVs via prefers-reduced-motion) */
 .kiosk-holiday-tape {
   margin: 0 -16px;
   border-top: 2px solid var(--border-dark);
@@ -421,46 +421,25 @@ html.kiosk-root {
   background: var(--accent);
   color: var(--yellow-soft);
   height: 42px;
-  display: flex;
-  align-items: center;
+  position: relative;
 }
 
 .kiosk-holiday-tape__track {
   display: inline-flex;
+  width: max-content;
+  max-width: none;
   white-space: nowrap;
   font-weight: 800;
   font-size: 0.98rem;
   letter-spacing: 0.02em;
-  animation: kiosk-holiday-tape-scroll 24s linear infinite;
+  line-height: 42px;
   will-change: transform;
+  backface-visibility: hidden;
 }
 
 .kiosk-holiday-tape__track span {
+  flex: 0 0 auto;
   padding: 0 12px;
-}
-
-@keyframes kiosk-holiday-tape-scroll {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .kiosk-holiday-tape__track {
-    animation: none;
-    transform: none;
-  }
-
-  .kiosk-holiday-tape__marquee {
-    justify-content: center;
-  }
-
-  .kiosk-holiday-tape__track span[aria-hidden='true'] {
-    display: none;
-  }
 }
 
 /* Kiosk attract / screensaver (long idle) */
